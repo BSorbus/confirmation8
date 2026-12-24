@@ -388,7 +388,9 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 :root[data-theme="contrast"] .validity--expired { color: var(--bad); }
 :root[data-theme="contrast"] .validity--unlimited { color: #FFFF00; background: #000000; }
 :root[data-theme="contrast"] :is(.hero, .site-footer) { background: #000000; color: #FFFFFF; }
-:root[data-theme="contrast"] .hero { border-bottom: 2px solid #FFFFFF; }
+/* Linie nagłówka i stopki białe jak pozostałe obramowania. Pas tytułowy bez dolnej linii – karty nachodzą na niego
+   i mają własne ramki, a linia przechodziłaby za nimi (widoczna w szczelinach po bokach). */
+:root[data-theme="contrast"] :is(.site-header, .site-footer) { border-color: #FFFFFF; }
 :root[data-theme="contrast"] :is(.hero__lead, .site-footer__brand, .site-footer__heading) { color: #FFFFFF; }
 :root[data-theme="contrast"] :is(.hero__qr, .site-footer a) { color: #FFFF00; }
 :root[data-theme="contrast"] :is(.site-footer__section, .site-footer__copy) { border-color: #FFFFFF !important; }
