@@ -14,7 +14,7 @@ gem "turbo-rails"
 gem "stimulus-rails"
 
 # Tłumaczenia Rails (m.in. polska odmiana liczebników: 1 pole / 2 pola / 5 pól)
-gem "rails-i18n", "~> 8.0"
+gem "rails-i18n", "~> 8.1"
 
 # Zaświadczenie PDF z kodem QR
 gem "prawn", "~> 2.5"
